@@ -27,3 +27,7 @@
 ## 加入功能
 
 * 撤销/重做功能
+
+## 遇到的问题
+
+* [unity WebException: The remote server returned an error: (403) Forbidden.](unity WebException: The remote server returned an error: (403) Forbidden.)
