@@ -3,6 +3,8 @@
 
 * 增加对iphonex系列的判断语句
 
+[unity-iphone-deviceModel](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
+
 * 开启谷歌广告的真实id
 
 * BUG 打开的时候有错误，不能显示上一页的半透明物体，需要点下一页才正常
