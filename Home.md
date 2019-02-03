@@ -1,9 +1,7 @@
 
 ## 任务
 
-* 增加对iphonex系列的判断语句
-
-* [unity-iphone-deviceModel](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
+* 修改画线的粗细范围
 
 * 开启谷歌广告的真实id
 
@@ -22,6 +20,10 @@
 * 最好做成统一的对话框模板
 
 * BUG 打开老版本的时候会出现加载异常导致程序异常，解决方案：在存储文件中加入版本信息，纪录该文件是由哪个版本的软阿健生成的，当加载该文件时获取当前软件的版本信息进行对比，自动进行格式转换。
+
+* 增加对iphonex系列的判断语句
+
+* [unity-iphone-deviceModel](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
 
 
 ### 重新做图标，用AI做矢量图 
@@ -60,3 +62,4 @@
 ## 遇到的问题
 
 [unity WebException: The remote server returned an error: (403) Forbidden.](https://github.com/liudingzi/dranim/wiki/unity-WebException:-The-remote-server-returned-an-error:-(403)-Forbidden.)
+
