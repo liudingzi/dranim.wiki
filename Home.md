@@ -3,7 +3,7 @@
 
 * 增加对iphonex系列的判断语句
 
-[unity-iphone-deviceModel](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
+* [unity-iphone-deviceModel](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
 
 * 开启谷歌广告的真实id
 
