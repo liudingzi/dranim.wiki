@@ -1,9 +1,7 @@
 
 ## 任务
 
-* 更换新图标
-
-* 修改画线的粗细范围
+* 建立网页，添加教程，下载app链接
 
 * 开启谷歌广告的真实id
 
@@ -26,6 +24,10 @@
 * 增加对iphonex系列的判断语句
 
 * [unity-iphone-deviceModel](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
+
+* 更换新图标
+
+* 修改画线的粗细范围
 
 
 ### 重新做图标，用AI做矢量图 
