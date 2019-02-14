@@ -90,3 +90,4 @@
 
 [unity WebException: The remote server returned an error: (403) Forbidden.](https://github.com/liudingzi/dranim/wiki/unity-WebException:-The-remote-server-returned-an-error:-(403)-Forbidden.)
 
+[ScreenCapture.CaptureScreenshot]()
