@@ -1,5 +1,22 @@
 
 ## 任务
+```
+   switch (SystemInfo.deviceModel)
+        {
+            //case "iPad5,3":
+            //case "iPad5,2":
+		case "iPhone10,3":
+		case "iPhone10,6":
+		case "iPhone11,2":
+		case "iPhone11,4":
+		case "iPhone11,6":
+		case "iPhone11,8":
+                {
+                    margin = 0.03f;
+                    break;
+                }
+        }
+```
 
 * 建立网页，添加教程，下载app链接
 
