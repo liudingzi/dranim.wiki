@@ -129,3 +129,12 @@
 [unity WebException: The remote server returned an error: (403) Forbidden.](https://github.com/liudingzi/dranim/wiki/unity-WebException:-The-remote-server-returned-an-error:-(403)-Forbidden.)
 
 [ScreenCapture.CaptureScreenshot](https://github.com/liudingzi/dranim/wiki/ScreenCapture.CaptureScreenshot%E7%A7%BB%E5%8A%A8%E7%AB%AF%E4%BC%9A%E8%87%AA%E5%8A%A8%E4%BF%9D%E5%AD%98%E5%88%B0persistentdatapath%E4%B8%8B)
+
+## 版本更新纪录
+
+dranim_win4.rar  
+  1.添加了白色
+  2.修正了拓印bug
+
+dranim_win5.rar
+  1.0.0发布版
