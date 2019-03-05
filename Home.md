@@ -132,9 +132,12 @@
 
 ## 版本更新纪录
 
-dranim_win4.rar  
+dranim_win4.rar
+  
   1.添加了白色
+
   2.修正了拓印bug
 
 dranim_win5.rar
+
   1.0.0发布版
