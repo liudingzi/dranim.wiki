@@ -126,6 +126,12 @@
 
 * 撤销/重做功能
 
+## 发布更新
+
+* [苹果商店更新流程](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
+
+* [谷歌商店更新流程](https://github.com/liudingzi/dranim/wiki/unity-iphone-deviceModel)
+
 ## 遇到的问题
 
 [unity WebException: The remote server returned an error: (403) Forbidden.](https://github.com/liudingzi/dranim/wiki/unity-WebException:-The-remote-server-returned-an-error:-(403)-Forbidden.)
