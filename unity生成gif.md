@@ -5,3 +5,6 @@ https://www.cnblogs.com/feijian/p/4495362.html
 
 Android图片加载之认识bitmap的四种加载方式
 https://blog.csdn.net/ljx1400052550/article/details/79575031
+
+unity刷新安卓相册
+https://www.jianshu.com/p/8ecaffca7b47
