@@ -1,6 +1,8 @@
 
 ## 任务
 
+https://blog.csdn.net/zhu_free/article/details/79170847
+
 制作水印
 
 【注意】Android Support v4 支持库为强制依赖，请务必将其引入你的项目并且使用 23 版本以上的支持库（支持库向下兼容请勿担心），否则可能会导致程序崩溃！ Googleplay版本sdk强制要求v4版本为26及以上
