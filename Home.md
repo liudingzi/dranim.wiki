@@ -1,5 +1,8 @@
 
 ## 任务
+AAAAXXXX🎹<sdorica-sunset@qq.com>  17:57:22
+@Love oath ヾ 把那个复制的按钮收起来吧。。一不小心按到   把复制按钮加到撤销命令里
+
 *超级想要隔帧复制
 
 * IOS端gif生成
