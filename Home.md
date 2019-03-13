@@ -2,6 +2,7 @@
 ## 任务
 
 【注意】Android Support v4 支持库为强制依赖，请务必将其引入你的项目并且使用 23 版本以上的支持库（支持库向下兼容请勿担心），否则可能会导致程序崩溃！ Googleplay版本sdk强制要求v4版本为26及以上
+https://support.yomob.com/docs/sdk/introduction/unity/
 
 AAAAXXXX🎹<sdorica-sunset@qq.com>  17:57:22
 @Love oath ヾ 把那个复制的按钮收起来吧。。一不小心按到   把复制按钮加到撤销命令里
