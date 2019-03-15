@@ -8,3 +8,7 @@ https://blog.csdn.net/ljx1400052550/article/details/79575031
 
 unity刷新安卓相册
 https://www.jianshu.com/p/8ecaffca7b47
+
+Android实现截屏方式
+
+https://blog.csdn.net/zhangcanyan/article/details/79579377
