@@ -1,5 +1,8 @@
 
 ## 任务
+关于Unity3D中RenderTexture毛边的解决。
+
+https://blog.csdn.net/qq_28768929/article/details/51567847
 
 https://blog.csdn.net/macjeson/article/details/50035073
 
