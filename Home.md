@@ -1,5 +1,7 @@
 ## 任务
 
+更新一下windows中ios的版本  现在是2.5.1
+
 /clang:-1: linker command failed with exit code 1 (use -v to see invocation)
 需要倒入一个框架 assetsLibrary.framework  因为调用了一个库 用来更新相册gif
 
