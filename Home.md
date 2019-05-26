@@ -1,5 +1,7 @@
 ## 任务
 
+截两张图片，分辨率见照片或如下网站https://help.apple.com/app-store-connect/#/devd274dd925
+
 更新一下windows中ios的版本  现在是2.5.1
 
 /clang:-1: linker command failed with exit code 1 (use -v to see invocation)
