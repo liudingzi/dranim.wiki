@@ -1,5 +1,8 @@
 ## 任务
 
+/clang:-1: linker command failed with exit code 1 (use -v to see invocation)
+需要倒入一个框架 assetsLibrary.framework  因为调用了一个库 用来更新相册gif
+
 ```
 #if UNITY_IPHONE || UNITY_IOS || UNITY_TVOS
 
