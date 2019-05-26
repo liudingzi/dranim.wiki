@@ -1,5 +1,38 @@
 ## 任务
 
+```
+#if UNITY_IPHONE || UNITY_IOS || UNITY_TVOS
+
+using System.IO;
+
+using UnityEditor;
+using UnityEditor.Callbacks;
+using UnityEditor.iOS.Xcode;
+
+public static class PListProcessor
+{
+    [PostProcessBuild]
+    public static void OnPostProcessBuild(BuildTarget buildTarget, string path)
+    {
+        // Replace with your iOS AdMob app ID. Your AdMob App ID will look
+        // similar to this sample ID: ca-app-pub-3940256099942544~1458002511
+        string appId = "ca-app-pub-7961413132802182~4188172589";
+
+        string plistPath = Path.Combine(path, "Info.plist");
+        PlistDocument plist = new PlistDocument();
+
+		plist.ReadFromFile(plistPath);
+		plist.root.SetString("GADApplicationIdentifier", appId);
+		plist.root.SetString("NSPhotoLibraryAddUsageDescription", "使用相册");
+		plist.root.SetString("NSLocationWhenInUseUsageDescription", "使用位置");
+        File.WriteAllText(plistPath, plist.WriteToString());
+    }
+}
+
+#endif
+
+```
+
 * [daochugiffangfa](gifexport)
 
 * https://www.cnblogs.com/langtianya/p/3985306.html
